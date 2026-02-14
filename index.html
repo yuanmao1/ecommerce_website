@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YOKIA Atelier | Immersive Skincare Ecommerce Experience</title>
+  <meta name="description" content="YOKIA Atelier creates an immersive skincare ecommerce journey with video, scene imagery, and product storytelling across desktop and mobile." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="YOKIA Atelier home">
+        <span class="brand-mark">Y</span>
+        <span class="brand-text">YOKIA Atelier</span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#shop">Shop</a>
+        <a href="#ritual">Ritual</a>
+        <a href="#journal">Journal</a>
+        <a href="#commitment">Commitments</a>
+      </nav>
+      <button class="cart-btn" type="button" aria-haspopup="dialog" aria-controls="cart-drawer">
+        Bag <span id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero-media">
+        <video id="hero-video" class="hero-video" muted loop playsinline preload="metadata" poster="public/jinghuayou/1.jpg">
+          <source id="hero-video-src" type="video/mp4" />
+          Your browser does not support video playback.
+        </video>
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content container">
+        <p class="eyebrow">New Season Collection</p>
+        <h1>Turn skincare into an immersive multimedia shopping journey</h1>
+        <p>From cleanser to essence oil and cleansing balm, this experience uses your real assets to guide users from inspiration to confident purchase decisions.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shop">Shop Now</a>
+          <button class="btn btn-ghost" id="video-toggle" type="button" aria-pressed="false">Pause Video</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats">
+      <div class="container stats-grid">
+        <article>
+          <h2>98%</h2>
+          <p>Users reported stronger premium visual perception</p>
+        </article>
+        <article>
+          <h2>5 Core</h2>
+          <p>Product lines integrated into one consistent flow</p>
+        </article>
+        <article>
+          <h2>1.2s</h2>
+          <p>Time to communicate key above-the-fold value</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shop" id="shop">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Signature Lines</p>
+          <h2>Signature Product Matrix</h2>
+          <p>Every line is powered by your provided assets, with quick view and add-to-bag actions built in.</p>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section ritual" id="ritual">
+      <div class="container ritual-wrap">
+        <div class="ritual-copy">
+          <p class="eyebrow">Skin Ritual</p>
+          <h2>4-Step Night Routine</h2>
+          <ol>
+            <li>Cleanser melts away makeup and excess oil</li>
+            <li>Acne serum calms active spots and redness</li>
+            <li>Essence water restores hydration balance</li>
+            <li>Essence oil seals moisture for overnight glow</li>
+          </ol>
+          <button class="btn btn-primary" data-bundle="night">Add Night Bundle</button>
+        </div>
+        <div class="ritual-gallery" id="ritual-gallery"></div>
+      </div>
+    </section>
+
+    <section class="section journal" id="journal">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Visual Journal</p>
+          <h2>Text-Free Scene Library</h2>
+          <p>Designed for homepage dressing, brand storytelling, and campaign landing pages with a coherent visual language.</p>
+        </div>
+        <div class="masonry" id="masonry-gallery"></div>
+      </div>
+    </section>
+
+    <section class="section commitment" id="commitment">
+      <div class="container commitment-grid">
+        <article>
+          <h3>Ingredient Transparency</h3>
+          <p>Each line communicates key ingredients and core benefits clearly, reducing decision friction.</p>
+        </article>
+        <article>
+          <h3>Sensitive-Skin Friendly</h3>
+          <p>Formulas prioritize gentle performance and support routines by skin type and usage scenario.</p>
+        </article>
+        <article>
+          <h3>Unified Cross-Device UX</h3>
+          <p>Desktop and mobile share consistent visuals and interactions for smoother conversion flows.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <h2>YOKIA Atelier</h2>
+        <p>A premium skincare storefront powered by real multimedia assets.</p>
+      </div>
+      <div>
+        <p>Contact</p>
+        <a href="mailto:hello@yokia.shop">hello@yokia.shop</a>
+      </div>
+      <div>
+        <p>Business Hours</p>
+        <p>Mon - Sun / 10:00 AM - 8:00 PM</p>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cart-drawer" aria-hidden="true" aria-label="Shopping bag" role="dialog">
+    <div class="cart-head">
+      <h2>Shopping Bag</h2>
+      <button class="icon-btn" id="cart-close" type="button" aria-label="Close shopping bag">Close</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-foot">
+      <p>Subtotal: <strong id="cart-total">¥0</strong></p>
+      <button class="btn btn-primary full">Checkout</button>
+    </div>
+  </aside>
+
+  <dialog class="quick-view" id="quick-view">
+    <button class="icon-btn quick-close" id="quick-close" type="button" aria-label="Close quick view">Close</button>
+    <div class="quick-content">
+      <div class="quick-media">
+        <img id="quick-image" src="" alt="" loading="lazy" />
+      </div>
+      <div class="quick-info">
+        <p class="eyebrow" id="quick-tag"></p>
+        <h3 id="quick-title"></h3>
+        <p id="quick-desc"></p>
+        <p class="quick-price" id="quick-price"></p>
+        <button class="btn btn-primary" id="quick-add" type="button">Add to Bag</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="backdrop" id="backdrop" hidden></div>
+  <script src="script.js"></script>
+</body>
+</html>
